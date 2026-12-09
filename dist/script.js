@@ -74,6 +74,7 @@ for (i = 0; i < acc.length; i++) {
 /* Swiper - reviews */
 var swiper = new Swiper(".swiperReviews", {
   spaceBetween: 30,
+  centerInsufficientSlides: true,
   navigation: {
     nextEl: ".swiper-button-next-custom",
     prevEl: ".swiper-button-prev-custom",
@@ -99,6 +100,7 @@ var swiper = new Swiper(".swiperReviews", {
 /* Swiper - events */
 var swiper = new Swiper(".swiperEvents", {
   spaceBetween: 0,
+  centerInsufficientSlides: true,
   navigation: {
     nextEl: ".swiper-button-next-event",
     prevEl: ".swiper-button-prev-event",
@@ -120,6 +122,7 @@ var swiper = new Swiper(".swiperEvents", {
 
 /* Swiper - membership */
 var swiper = new Swiper(".swiperMembership", {
+  centerInsufficientSlides: true,
   spaceBetween: 0,
   navigation: {
     nextEl: ".swiper-button-next-membership",
