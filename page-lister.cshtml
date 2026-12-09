@@ -37,6 +37,7 @@
 @if (items.Any())
 {
     <section class="py-6">
+        <!-- New section required to add support for custom bg colors. Same format as other block sections   e.g.  <section class="bg-sports-dark-blue-10 py-6"> -->
         <div class="container mx-auto px-5 md:px-0">
 
             @if (!string.IsNullOrWhiteSpace(content.Heading))
@@ -47,7 +48,7 @@
             <div class="grid @colsClass gap-6">
                 @foreach (var item in items)
                 {
-                    <a href="@item.Url" target="@item.Target" class="block @(isCompact ? "" : "bg-white rounded-3xl overflow-hidden") hover:opacity-90 transition-opacity">
+                    <a href="@item.Url" target="@item.Target" class="block @(isCompact ? "" : "bg-white rounded-3xl overflow-hidden") shadow-lg hover:shadow-xl/60 transition-all ease-in-out">
 
                         @if (showImage && !imageLeft && item.Image != null)
                         {
@@ -68,7 +69,7 @@
                             <div>
                                 @if (style != ListerStyleOptions.Image)
                                 {
-                                    <h3 class="@(isCompact ? "text-base font-semibold" : "text-xl font-semibold") mb-1">@item.Title</h3>
+                                    <h3 class="@(isCompact ? "text-base font-semibold" : "text-xl font-semibold") !mt-0 mb-1">@item.Title</h3>
                                 }
                                 @if (showSummary && !string.IsNullOrWhiteSpace(item.Summary))
                                 {
