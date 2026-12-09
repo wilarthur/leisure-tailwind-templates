@@ -80,6 +80,7 @@ form label {
 }
 
 .umbraco-forms-form input.text,
+.umbraco-forms-form input.datepickerfield,
 .umbraco-forms-form textarea {
   max-width: 800px !important;
   width: 100% !important;
