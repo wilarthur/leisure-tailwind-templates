@@ -56,7 +56,6 @@
   color: #012169;
 }
 
-.input_wrap input,
 .input_wrap select {
   width: 100%;
   max-width: 800px;
@@ -73,6 +72,13 @@
   background-repeat: no-repeat;
   background-position-x: 100%;
   background-position-y: 50%;
+}
+
+.input_wrap input {
+  -webkit-appearance: auto;
+  -moz-appearance: auto;
+  appearance: auto;
+  background-image: none;
 }
 
 .submit_wrap button,
